@@ -84,6 +84,7 @@ properties:
       - Illumina MiSeq
       - Illumina NextSeq
       - Illumina NovaSeq 6000
+      - Illumina NovaSeq X Plus
       - Ion Torrent PGM
       - Ion Torrent Proton
       - NextSeq 500
